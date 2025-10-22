@@ -1,0 +1,57 @@
+html{
+    font-family: cursive;
+    background-color: #FFE6D4;
+    color: yellow;
+}
+
+.banner {
+    background-color: #CD2C58;
+    margin: 0% 25%;
+    text-align: center;
+    border: solid #E06B80;
+}
+
+.text {
+    margin: 0px;
+}
+
+.picture {
+    text-align: center;
+    border: dotted #E06B80;
+    margin: 1% 25%;
+}
+
+img {
+    width: 100%;
+}
+
+#bring {
+    text-align: center;
+    color: #CD2C58;
+}
+
+.detail {
+    background-color: #CD2C58;
+    border: solid #E06B80;
+    margin: 1% 25%;
+    text-align: center;
+}
+
+#map {
+    color: #CD2C58;
+}
+
+.map {
+    text-align: center;
+}
+
+a:link {
+    color: #CD2C58;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: yellowgreen;
+    color: #E06B80;
+}
+
